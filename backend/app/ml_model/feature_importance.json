@@ -1,0 +1,22 @@
+{
+  "outflow_cumecs": 0.1430561961834457,
+  "inflow_cumecs": 0.13514376730959046,
+  "upstream_release_cumecs": 0.08268354546586484,
+  "upstream_pressure_score": 0.08239014838339409,
+  "storage_percent": 0.07574577862090734,
+  "estimated_velocity_mps": 0.06533032253558174,
+  "basin_flood_frequency_5y": 0.06468432349255772,
+  "upstream_inflow_cumecs": 0.056053379917815414,
+  "upstream_storage_percent": 0.053041846396934635,
+  "district": 0.03244156292577649,
+  "estimated_travel_time_hours": 0.031379258299473314,
+  "month_sin": 0.029585781584803825,
+  "season": 0.02938938506051943,
+  "storage_trend": 0.024741471189969277,
+  "upstream_dam_count": 0.020784994225261526,
+  "rainfall_mm": 0.019594692079138488,
+  "river_basin": 0.0180555379126952,
+  "hours_until_upstream_arrival": 0.015344660973673239,
+  "upstream_distance_km": 0.013167644601725658,
+  "month_cos": 0.007385702840871783
+}

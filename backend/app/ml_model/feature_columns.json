@@ -1,0 +1,22 @@
+[
+  "storage_percent",
+  "storage_trend",
+  "inflow_cumecs",
+  "outflow_cumecs",
+  "rainfall_mm",
+  "basin_flood_frequency_5y",
+  "upstream_release_cumecs",
+  "upstream_inflow_cumecs",
+  "upstream_storage_percent",
+  "upstream_distance_km",
+  "estimated_velocity_mps",
+  "estimated_travel_time_hours",
+  "hours_until_upstream_arrival",
+  "upstream_pressure_score",
+  "upstream_dam_count",
+  "month_sin",
+  "month_cos",
+  "season",
+  "river_basin",
+  "district"
+]

@@ -1,0 +1,101 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+:root {
+  /* Original Civic Theme Tokens */
+  --color-bg: #F4F7F5;
+  --color-surface: #FFFFFF;
+  --color-surface-sunken: #EAEFEC;
+  --color-ink: #101E1C;
+  --color-ink-soft: #4B5C59;
+  --color-border: #D8E0DD;
+
+  --color-primary: #0E5C56;
+  --color-primary-dark: #093F3B;
+  --color-primary-tint: #E3EEEC;
+
+  --color-accent: #C98A2E;      
+  --color-accent-tint: #FBF0DD;
+
+  --color-risk-low: #2E7D4F;
+  --color-risk-low-tint: #E4F3EA;
+  --color-risk-moderate: #C99A1D;
+  --color-risk-moderate-tint: #FBF3DC;
+  --color-risk-high: #C9682A;
+  --color-risk-high-tint: #FBEADC;
+  --color-risk-severe: #A82420;
+  --color-risk-severe-tint: #F8E1DF;
+
+  /* Leaflet overrides */
+  --leaflet-border: var(--color-border);
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Source Serif 4', Georgia, serif;
+  color: var(--color-primary-dark);
+}
+
+.mono {
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+@layer components {
+  .card {
+    @apply bg-white border border-[#D8E0DD] rounded-[14px] p-5 shadow-[0_1px_2px_rgba(16,30,28,0.06),0_4px_12px_rgba(16,30,28,0.05)];
+  }
+
+  .eyebrow {
+    @apply font-mono text-[11px] tracking-[0.08em] uppercase text-[#4B5C59] mb-1 block;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-[18px] py-[10px] rounded-lg border border-transparent text-sm font-semibold cursor-pointer transition-all active:translate-y-[1px];
+    font-family: 'IBM Plex Sans', sans-serif;
+  }
+
+  .btn-sm {
+    @apply px-[12px] py-[6px] text-[13px];
+  }
+
+  .btn-primary {
+    @apply bg-[#0E5C56] text-white hover:bg-[#093F3B];
+  }
+
+  .btn-ghost {
+    @apply bg-transparent border-[#D8E0DD] text-[#101E1C] hover:bg-[#EAEFEC];
+  }
+}
+
+/* Storage Gauge from old project */
+.gauge {
+  position: relative;
+  width: 18px;
+  border-radius: 999px;
+  background: var(--color-surface-sunken);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+  display: inline-block;
+}
+.gauge::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: var(--gauge-fill);
+  background: var(--gauge-color);
+  transition: height 0.4s ease;
+}
+.gauge-md { height: 56px; }
+
+/* Custom Leaflet Map styling */
+.leaflet-container {
+  background-color: #E3EEEC !important; /* Water-like tint for empty space */
+  border-radius: 14px;
+}
